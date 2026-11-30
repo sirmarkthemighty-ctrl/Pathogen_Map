@@ -59,7 +59,7 @@ The handbook was read from a scan, partly by OCR; verify any dose you rely on.
 
 ## Pictures and microscopy findings
 
-218 organisms show a picture and 163 show microscopy findings (mainly from Murray, *Medical Microbiology*, 9th ed);
+219 organisms show a picture and 165 show microscopy findings (mainly from Murray, *Medical Microbiology*, 9th ed);
 the rest show N/A. They have not been clinically proofread. Many pictures are cultures, electron micrographs,
 animal samples or related species: read each caption.
 
