@@ -3,7 +3,7 @@
 
 A bedside and teaching tool by Warodom Phaenthong, M.D. It is one self-contained HTML page
 (`pathogen-map.html`, opened by `index.html`) that runs in the browser, with no installation and no data
-sent anywhere. Version 1.1.0.
+sent anywhere. Version 1.2.0.
 
 It is decision support for healthcare professionals. It does not replace the source documents, your local
 antibiogram, hospital protocols, renal function and allergy checks, or clinical judgement.
@@ -56,6 +56,17 @@ hospital-acquired and non-pathogenic lists, most endemic areas and many test des
 knowledge. A review sheet for a clinician to tick off is kept with the author.
 
 The handbook was read from a scan, partly by OCR; verify any dose you rely on.
+
+## Pictures and microscopy findings
+
+218 organisms show a picture and 163 show microscopy findings (mainly from Murray, *Medical Microbiology*, 9th ed);
+the rest show N/A. They have not been clinically proofread. Many pictures are cultures, electron micrographs,
+animal samples or related species: read each caption.
+
+Pictures are from the CDC [Public Health Image Library](https://wwwn.cdc.gov/phil/) (public domain) and
+[DPDx](https://www.cdc.gov/dpdx/). Source: CDC; each card credits the provider or photographer and links to the CDC
+page. The material is otherwise available on the CDC website free of charge. Its use here does not imply
+endorsement by CDC, ATSDR or HHS. Keep the `pathogen-map-images` folder next to the page for offline use.
 
 ## Editing
 
