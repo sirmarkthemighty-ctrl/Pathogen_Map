@@ -12,7 +12,7 @@ antibiogram, hospital protocols, renal function and allergy checks, or clinical 
 
 ## What it does
 
-- **342 pathogens** plus 15 infection-site (empirical therapy) entries, in two views: **Notes** (handwritten-style
+- **342 pathogens** plus infection-site (empirical therapy) cards, in two views: **Notes** (handwritten-style
   outline, the default) and **Map** (mind map; drag to pan, pinch or scroll to zoom).
 - **Grouped for learning:** Gram-positive, Gram-negative and other bacteria, fungi, protozoa, parasites, viruses
   and prions, with sub-groups largely following Murray's *Medical Microbiology* (9th ed); species of one genus sit
@@ -81,7 +81,8 @@ proofread. The pictures include clinical photographs, one of genital lesions.
 
 ## Infection sites
 
-Thirteen infection sites are split into 65 clinical subgroups (encephalitis and undifferentiated fever stay single),
+Twelve infection sites are split into 65 clinical subgroups (encephalitis and undifferentiated fever stay single;
+community and hospital pneumonia share one "Pneumonia" group). Each row shows a short first-line choice. Text is
 condensed from the Siriraj Handbook of Infectious Disease pages named on each card; endocarditis keeps its handbook,
 ESC 2023 and AHA text. Not clinically proofread and not cross-checked with newer guidelines.
 
