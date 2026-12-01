@@ -59,14 +59,18 @@ The handbook was read from a scan, partly by OCR; verify any dose you rely on.
 
 ## Pictures and microscopy findings
 
-219 organisms show a picture and 165 show microscopy findings (mainly from Murray, *Medical Microbiology*, 9th ed);
+297 organisms show a picture and 165 show microscopy findings (mainly from Murray, *Medical Microbiology*, 9th ed);
 the rest show N/A. They have not been clinically proofread. Many pictures are cultures, electron micrographs,
 animal samples or related species: read each caption.
 
-Pictures are from the CDC [Public Health Image Library](https://wwwn.cdc.gov/phil/) (public domain) and
+Most pictures are from the CDC [Public Health Image Library](https://wwwn.cdc.gov/phil/) (public domain) and
 [DPDx](https://www.cdc.gov/dpdx/). Source: CDC; each card credits the provider or photographer and links to the CDC
 page. The material is otherwise available on the CDC website free of charge. Its use here does not imply
-endorsement by CDC, ATSDR or HHS. Keep the `pathogen-map-images` folder next to the page for offline use.
+endorsement by CDC, ATSDR or HHS.
+
+78 pictures (files starting `wm-`) are from [Wikimedia Commons](https://commons.wikimedia.org/), each under its own
+licence (public domain, CC0, CC BY or CC BY-SA). Each card names the author and licence and links to the file page;
+the pictures were resized and converted to JPEG. Their captions were written for this app. Keep the `pathogen-map-images` folder next to the page for offline use.
 
 ## Editing
 

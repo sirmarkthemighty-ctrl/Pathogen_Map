@@ -10,9 +10,13 @@ The drug lists are short condensed summaries of the sources named in each pathog
 (chiefly the Siriraj "Handbook of Infectious Disease"); they are not quotations and the source
 documents belong to their authors and publishers.
 
-The pictures in pathogen-map-images/ are from the US Centers for Disease Control and Prevention (Public Health
+The pictures in pathogen-map-images/ whose names do not start with "wm-" are from the US Centers for Disease Control and Prevention (Public Health
 Image Library and DPDx). They are not covered by the licence above. Credit CDC and the named provider. They are
 available free of charge on the CDC website; their use does not imply endorsement by CDC, ATSDR or HHS.
+
+Files starting "wm-" are from Wikimedia Commons. Each keeps its own licence (public domain, CC0, CC BY or
+CC BY-SA) and belongs to the author named on its card, which links to the file page and licence. They were
+resized and converted to JPEG. They are not covered by the licence above.
 
 No warranty. The app is decision support for healthcare professionals. It does not replace the
 source documents, local antibiograms, hospital protocols, product labels or clinical judgement.
