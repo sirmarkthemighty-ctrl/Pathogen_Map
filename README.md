@@ -74,7 +74,7 @@ the pictures were resized and converted to JPEG. Their captions were written for
 
 ## Diseases
 
-75 organisms, mostly bacteria, list their diseases (*S. aureus* also on MSSA and MRSA); each opens a popup with a hallmark, features,
+116 organisms, bacteria and viruses, list their diseases (*S. aureus* also on MSSA and MRSA); each opens a popup with a hallmark, features,
 at-risk group, diagnosis and, where one passed review, a picture. Text is condensed from Murray, *Medical
 Microbiology*, 9th ed; Thai disease names were supplied for this app. Missing items show N/A. Not clinically
 proofread. The pictures include clinical photographs, one of genital lesions.
