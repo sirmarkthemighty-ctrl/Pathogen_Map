@@ -68,13 +68,13 @@ Most pictures are from the CDC [Public Health Image Library](https://wwwn.cdc.go
 page. The material is otherwise available on the CDC website free of charge. Its use here does not imply
 endorsement by CDC, ATSDR or HHS.
 
-111 pictures (files starting `wm-`, including electron micrographs and disease pictures) are from [Wikimedia Commons](https://commons.wikimedia.org/), each under its own
+122 pictures (files starting `wm-`, including electron micrographs and disease pictures) are from [Wikimedia Commons](https://commons.wikimedia.org/), each under its own
 licence (public domain, CC0, CC BY or CC BY-SA). Each card names the author and licence and links to the file page;
 the pictures were resized and converted to JPEG. Their captions were written for this app. Keep the `pathogen-map-images` folder next to the page for offline use.
 
-## Diseases (pilot)
+## Diseases
 
-21 organisms (*S. aureus* shown on MSSA and MRSA) list their diseases; each opens a popup with a hallmark, features,
+75 organisms, mostly bacteria, list their diseases (*S. aureus* also on MSSA and MRSA); each opens a popup with a hallmark, features,
 at-risk group, diagnosis and, where one passed review, a picture. Text is condensed from Murray, *Medical
 Microbiology*, 9th ed; Thai disease names were supplied for this app. Missing items show N/A. Not clinically
 proofread. The pictures include clinical photographs, one of genital lesions.
