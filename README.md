@@ -68,16 +68,22 @@ Most pictures are from the CDC [Public Health Image Library](https://wwwn.cdc.go
 page. The material is otherwise available on the CDC website free of charge. Its use here does not imply
 endorsement by CDC, ATSDR or HHS.
 
-122 pictures (files starting `wm-`, including electron micrographs and disease pictures) are from [Wikimedia Commons](https://commons.wikimedia.org/), each under its own
+126 pictures (files starting `wm-`, including electron micrographs and disease pictures) are from [Wikimedia Commons](https://commons.wikimedia.org/), each under its own
 licence (public domain, CC0, CC BY or CC BY-SA). Each card names the author and licence and links to the file page;
 the pictures were resized and converted to JPEG. Their captions were written for this app. Keep the `pathogen-map-images` folder next to the page for offline use.
 
 ## Diseases
 
-116 organisms, bacteria and viruses, list their diseases (*S. aureus* also on MSSA and MRSA); each opens a popup with a hallmark, features,
+210 organisms list their diseases (*S. aureus* also on MSSA and MRSA); each opens a popup with a hallmark, features,
 at-risk group, diagnosis and, where one passed review, a picture. Text is condensed from Murray, *Medical
 Microbiology*, 9th ed; Thai disease names were supplied for this app. Missing items show N/A. Not clinically
 proofread. The pictures include clinical photographs, one of genital lesions.
+
+## Infection sites
+
+Thirteen infection sites are split into 65 clinical subgroups (encephalitis and undifferentiated fever stay single),
+condensed from the Siriraj Handbook of Infectious Disease pages named on each card; endocarditis keeps its handbook,
+ESC 2023 and AHA text. Not clinically proofread and not cross-checked with newer guidelines.
 
 ## Editing
 
