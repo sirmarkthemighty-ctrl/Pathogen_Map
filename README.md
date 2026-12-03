@@ -3,7 +3,7 @@
 
 A bedside and teaching tool by Warodom Phaenthong, M.D. It is one self-contained HTML page
 (`pathogen-map.html`, opened by `index.html`) that runs in the browser, with no installation and no data
-sent anywhere. Version 1.2.1.
+sent anywhere. Version 1.2.2.
 
 It is decision support for healthcare professionals. It does not replace the source documents, your local
 antibiogram, hospital protocols, renal function and allergy checks, or clinical judgement.
@@ -33,7 +33,7 @@ antibiogram, hospital protocols, renal function and allergy checks, or clinical 
 Drug lists follow the Siriraj *Handbook of Infectious Disease* (Faculty of Medicine Siriraj Hospital, Mahidol
 University), with the more recent guidance used as the main source where it differs:
 
-- **Thai guidelines used as the main source where available:** Thai Transplant Care 2025 (BK polyomavirus), the Thai COVID-19 guideline of 12 Aug 2024, the Thailand H. pylori consensus 2015 and the Thai DDC rabies guide (2019).
+- **Thai guidelines used as the main source where available:** Thai Transplant Care 2025 (BK polyomavirus), the Thai COVID-19 guideline of 12 Aug 2024, the Thailand H. pylori consensus 2015, the Thai DDC rabies guide (2019) and the Thai UTI guideline 2568 (IDAT).
 - **IDAT 2026** (Infectious Disease Association of Thailand): Guidance for the Treatment of Multidrug-Resistant
   Gram-Negative Bacterial Infections (AmpC, ESBL, CRE, Acinetobacter, Pseudomonas, Stenotrophomonas) and the
   melioidosis guideline, with the Thai DDC Melioidosis Manual 2021.
@@ -83,10 +83,19 @@ proofread. The pictures include clinical photographs, one of genital lesions.
 
 ## Infection sites
 
-Twelve infection sites are split into 65 clinical subgroups (encephalitis and undifferentiated fever stay single;
+Twelve infection sites are split into 68 clinical subgroups (encephalitis and undifferentiated fever stay single;
 community and hospital pneumonia share one "Pneumonia" group). Each row shows a short first-line choice. Text is
-condensed from the Siriraj Handbook of Infectious Disease pages named on each card; endocarditis keeps its handbook,
-ESC 2023 and AHA text. Not clinically proofread and not cross-checked with newer guidelines.
+condensed from the Siriraj Handbook of Infectious Disease pages named on each card. A content audit (December 2026)
+brought newer sources in where they differ, keeping the handbook regimen in the card's note:
+
+- **Urinary tract infection:** the Thai UTI guideline 2568 (Infectious Disease Association of Thailand) leads the
+  cystitis, pyelonephritis, complicated and catheter-related cards, and three new cards (asymptomatic bacteriuria,
+  UTI in pregnancy, UTI from multidrug-resistant bacteria). The E. coli and Klebsiella cards follow it too.
+- **Endocarditis:** ESC 2023 recommendation tables, with the AHA empirical regimen.
+- **Necrotising fasciitis:** IDSA 2014 empirical cover. **Gonorrhoea, chlamydia, trichomoniasis:** CDC 2021 (a Thai
+  STI guideline has not been checked). **C. difficile:** IDSA/SHEA 2021. **HIV-2:** DHHS. **CAP:** ATS/IDSA 2019 wording.
+
+Not clinically proofread.
 
 ## Editing
 
