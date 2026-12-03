@@ -18,5 +18,9 @@ Files starting "wm-" are from Wikimedia Commons. Each keeps its own licence (pub
 CC BY-SA) and belongs to the author named on its card, which links to the file page and licence. They were
 resized and converted to JPEG. They are not covered by the licence above.
 
+Files starting "pmc-" are figures from open-access journal articles licensed CC BY 3.0 or CC BY 4.0. Each belongs
+to the article's authors, named with the year and PMCID on its card, which links to the article on PubMed Central.
+They were resized and converted to JPEG and their captions rewritten. They are not covered by the licence above.
+
 No warranty. The app is decision support for healthcare professionals. It does not replace the
 source documents, local antibiograms, hospital protocols, product labels or clinical judgement.

@@ -59,7 +59,7 @@ The handbook was read from a scan, partly by OCR; verify any dose you rely on.
 
 ## Pictures and microscopy findings
 
-288 organisms show a diagnostic picture and 165 show microscopy findings (mainly from Murray, *Medical Microbiology*,
+299 organisms show a diagnostic picture and 165 show microscopy findings (mainly from Murray, *Medical Microbiology*,
 9th ed); the rest show N/A. Organism cards show only pictures that help identify the organism, grouped by method:
 staining, culture (medium named), electron microscopy (viruses only), unstained microscopy, histology or cytology,
 and whole parasite or arthropod. Where the picture source does not state the stain, medium or preparation, the card
@@ -72,7 +72,12 @@ endorsement by CDC, ATSDR or HHS.
 
 200 pictures (files starting `wm-`, including electron micrographs and disease pictures) are from [Wikimedia Commons](https://commons.wikimedia.org/), each under its own
 licence (public domain, CC0, CC BY or CC BY-SA). Each card names the author and licence and links to the file page;
-the pictures were resized and converted to JPEG. Their captions were written for this app. Keep the `pathogen-map-images` folder next to the page for offline use.
+the pictures were resized and converted to JPEG. Their captions were written for this app.
+
+21 pictures (files starting `pmc-`) are figures from open-access journal articles under CC BY 3.0 or 4.0, found
+through [Europe PMC](https://europepmc.org/) and downloaded from PubMed Central. Each card names the authors, year
+and PMCID and links to the article; the figures were resized and converted to JPEG, and the captions were rewritten
+for this app. Keep the `pathogen-map-images` folder next to the page for offline use.
 
 ## Diseases
 
