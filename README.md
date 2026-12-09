@@ -59,7 +59,7 @@ The handbook was read from a scan, partly by OCR; verify any dose you rely on.
 
 ## Pictures and microscopy findings
 
-299 organisms show a diagnostic picture and 165 show microscopy findings (mainly from Murray, *Medical Microbiology*,
+299 organisms show a diagnostic picture and 261 show microscopy findings (mainly from Murray, *Medical Microbiology*,
 9th ed); the rest show N/A. Organism cards show only pictures that help identify the organism, grouped by method:
 staining, culture (medium named), electron microscopy (viruses only), unstained microscopy, histology or cytology,
 and whole parasite or arthropod. Where the picture source does not state the stain, medium or preparation, the card
