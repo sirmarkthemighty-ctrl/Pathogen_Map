@@ -3,7 +3,7 @@
 
 A bedside and teaching tool by Warodom Phaenthong, M.D. It is one self-contained HTML page
 (`pathogen-map.html`, opened by `index.html`) that runs in the browser, with no installation and no data
-sent anywhere. Version 1.2.2.
+sent anywhere. Version 1.2.3.
 
 It is decision support for healthcare professionals. It does not replace the source documents, your local
 antibiogram, hospital protocols, renal function and allergy checks, or clinical judgement.
@@ -83,7 +83,9 @@ for this app. Keep the `pathogen-map-images` folder next to the page for offline
 
 210 organisms list their diseases (*S. aureus* also on MSSA and MRSA); each opens a popup with a hallmark, features,
 at-risk group, diagnosis and, where one passed review, a picture. Text is condensed from Murray, *Medical
-Microbiology*, 9th ed; Thai disease names were supplied for this app. Missing items show N/A. Not clinically
+Microbiology*, 9th ed (chapter summary boxes and the Epidemiology and Laboratory Diagnosis sections); hallmarks are
+short phrases taken from each card's own feature text. Thai disease names were supplied for this app. Missing items
+show N/A (4 hallmarks, 19 at-risk and 41 diagnosis fields, mostly rare moulds, HACEK and some helminths). Not clinically
 proofread. The pictures include clinical photographs, one of genital lesions.
 
 ## Infection sites
